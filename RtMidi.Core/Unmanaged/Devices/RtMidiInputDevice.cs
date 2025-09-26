@@ -28,7 +28,7 @@ namespace RtMidi.Core.Unmanaged.Devices
                 CheckForError(handle);
 
                 Log.Debug("Setting types to ignore");
-                RtMidiC.Input.IgnoreTypes(handle, false, true, true);
+                RtMidiC.Input.IgnoreTypes(handle, false, false, false);
                 CheckForError(handle);
 
                 Log.Debug("Setting input callback");
